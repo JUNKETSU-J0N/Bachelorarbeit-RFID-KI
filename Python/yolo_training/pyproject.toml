@@ -1,0 +1,17 @@
+[project]
+name = "yolo-training"
+version = "0.1.0"
+description = "Bilddatenerfassung und Training fuer Citadel-Farbtoepfe"
+requires-python = ">=3.12,<3.13"
+dependencies = ["opencv-python==4.13.0.92", "Pillow==12.3.0"]
+
+[project.optional-dependencies]
+training = ["ultralytics==8.4.158", "torch==2.12.0", "torchvision==0.27.0", "PyYAML==6.0.3"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["capture", "training"]
+py-modules = ["main", "dataset", "train"]

@@ -1,0 +1,19 @@
+<header>
+  <div>
+    <span class="test-badge">{{ 'test.badge' | translate }}</span>
+    <h1>{{ 'test.title' | translate }}</h1>
+    <p>{{ 'shelf.dimensions' | translate:{rows: shelf.configuration().rows, columns: shelf.configuration().columns, slots: shelf.slots().length} }}</p>
+  </div>
+  <div class="actions">
+    <a mat-stroked-button routerLink="/regalkonfiguration">{{ 'shelf.configure' | translate }}</a>
+    <button mat-flat-button (click)="generate()" [disabled]="shelf.busy()">{{ 'test.generate' | translate }}</button>
+  </div>
+</header>
+<p>{{ 'test.description' | translate }}</p>
+<p role="status">{{ (shelf.connection() === 'connected' ? 'shelf.connected' : 'shelf.disconnected') | translate }}</p>
+@if (shelf.error()) { <p role="alert">{{ shelf.error() | translate }}</p> }
+@if (shelf.mode() === 'test') {
+  <app-shelf-grid />
+} @else {
+  <p>{{ 'test.inactive' | translate }}</p>
+}

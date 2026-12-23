@@ -1,0 +1,71 @@
+{
+  "app": { "title": "Farblager", "subtitle": "RFID & KI", "browserTitle": "Farblager · RFID & KI" },
+  "navigation": {
+    "workspace": "Arbeitsbereich", "mainLabel": "Hauptnavigation", "toggleLabel": "Navigation ein- oder ausklappen",
+    "ki": "KI-Erkennung", "rfid": "RFID-Erfassung", "configuration": "Regalkonfiguration", "test": "Test"
+  },
+  "theme": { "darkLabel": "Dunkles Design", "switchToLight": "Lightmode", "switchToDark": "Darkmode" },
+  "shelf": {
+    "gridLabel": "Regalansicht, bei Bedarf horizontal scrollbar", "slot": "Slot {{number}}", "empty": "Leer",
+    "unknown": "Unbekannt / unsicher", "hex": "HEX: {{value}}", "confidence": "Confidence: {{value}}",
+    "notAvailable": "—", "dimensions": "{{rows}} Reihen × {{columns}} Spalten · {{slots}} Slots",
+    "tagCode": "Topfkennung: {{code}}",
+    "source": { "rfid": "RFID-Scan", "ki": "KI-Erkennung", "manual": "Manuell zugeordnet", "corrected": "Manuell korrigiert", "test": "Testdaten" },
+    "configure": "Regal konfigurieren", "connected": "Live-Verbindung zu Quarkus aktiv.",
+    "disconnected": "Live-Verbindung unterbrochen oder wird aufgebaut. Angezeigte Daten können veraltet sein.",
+    "modeInactive": "Der ausgewählte Messmodus ist im Webservice noch nicht aktiv.",
+    "activateMode": "Messmodus aktivieren", "modeActive": "Messmodus aktiv. Die Geräteanbindung folgt im nächsten Schritt."
+  },
+  "configuration": {
+    "description": "Nummerierung von oben links, zeilenweise. Maximal 20 Slots.", "rows": "Reihen", "columns": "Spalten",
+    "resetHint": "Die Übernahme setzt die gesamte Belegung zurück.", "save": "Konfiguration übernehmen",
+    "saved": "Konfiguration übernommen. Alle Slots sind leer.",
+    "current": "Aktuell: {{rows}} × {{columns}} · {{slots}} Slots"
+  },
+  "test": {
+    "title": "Testansicht", "badge": "Zufällige Testdaten",
+    "description": "Alle Slots der aktuellen Regalkonfiguration werden mit zufälligen Citadel-Farben gefüllt. Dies sind keine Messwerte.",
+    "generate": "Neu würfeln", "inactive": "Testmodus ist nicht aktiv. Mit „Neu würfeln“ kannst du eine neue Testbelegung erstellen."
+  },
+  "correction": {
+    "scan": "Scannen und diesem Slot zuordnen",
+    "scanHint": "Genau einen Topf auf den Reader legen und das Hersteller-Tool schließen. Der Scan ersetzt diesen Slot und schützt ihn manuell. Ist der Topf bereits erfasst, wird sein bisheriger Slot geleert. Es wird nichts ausgebucht.",
+    "tagChange": "Topfkennung: {{before}} → {{after}}",
+    "open": "Slot {{number}} korrigieren", "title": "Slot {{number}} korrigieren",
+    "manual": "Manuell geschützt", "protected": "Automatische Messungen überschreiben diesen Slot erst nach deiner Freigabe.",
+    "hint": "Korrekturen schützen den Slot bis zur Freigabe. Moduswechsel und neue Regalkonfiguration löschen Schutz und Verlauf.",
+    "colour": "Farbe auswählen", "save": "Farbe übernehmen", "clear": "Slot leeren",
+    "moveTitle": "Verschieben oder tauschen", "target": "Zielslot", "move": "Verschieben / tauschen",
+    "swapHint": "Ist der Zielslot belegt, werden die Inhalte getauscht. Beide Slots werden manuell geschützt.",
+    "release": "Automatische Erfassung freigeben", "close": "Schließen",
+    "stale": "Der Regalzustand hat sich geändert. Bitte den Dialog schließen und den Slot erneut öffnen.",
+    "history": "Korrekturen in dieser Sitzung", "previousConfidence": "Vorheriger Confidence Score: {{value}}",
+    "action": { "correct": "Manuell korrigiert", "move": "Verschoben", "swap": "Getauscht", "release": "Automatische Erfassung freigegeben", "scan": "RFID-Scan gezielt zugeordnet" }
+  },
+  "rfid": {
+    "scan": "Jetzt scannen", "scanning": "Scan läuft …",
+    "scanHint": "Genau einen Topf auflegen und scannen. Neue Kennung: erster freier Slot. Bereits erfasste Kennung: genau diesen Topf ausbuchen. Das Hersteller-Tool muss geschlossen sein.",
+    "result": { "in": "{{name}} ({{code}}) wurde in Slot {{slot}} eingebucht. Bitte den Topf dort einsortieren.", "out": "{{name}} ({{code}}) wurde aus Slot {{slot}} ausgebucht." },
+    "errors": {
+      "invalidRequest": "Ungültiger Scanauftrag. Bitte die RFID-Seite neu öffnen.",
+      "inactiveMode": "RFID ist nicht aktiv oder die Messsitzung wurde gewechselt. Bitte RFID erneut aktivieren.",
+      "staleState": "Der Regalzustand hat sich während des Scans geändert. Bitte prüfen und erneut scannen.",
+      "unknownTag": "Die Kennung passt zu keiner Katalogfarbe. Bitte den Tag im Hersteller-Tool gemäß der bestätigten Kennung beschriften.",
+      "protectedSlot": "Dieser Topf steht in einem manuell geschützten Slot. Bitte zuerst die automatische Erfassung für diesen Slot freigeben und erneut scannen.",
+      "shelfFull": "Kein freier, ungeschützter Slot verfügbar. Bitte einen Slot leeren oder freigeben.",
+      "readerUnavailable": "Reader-SDK nicht verfügbar. Bitte den DLL-Pfad in Quarkus konfigurieren; Windows und eine 64-Bit-JVM sind erforderlich.",
+      "readerError": "Der Reader konnte nicht erfolgreich lesen. Bitte USB-Verbindung und aufgelegten Tag prüfen und das Hersteller-Tool schließen.",
+      "noTags": "Kein Tag erkannt. Bitte genau einen Topf auf den Reader legen und erneut scannen.",
+      "multipleTags": "Mehrere Tags erkannt. Bitte genau einen Topf auflegen; der Regalzustand wurde nicht geändert.",
+      "invalidTag": "Die gelesenen Daten enthalten kein gültiges achtstelliges Kürzel. Bitte den EPC-Kürzelbereich prüfen."
+    }
+  },
+  "errors": {
+    "conflict": "Der Zustand wurde geändert oder der Slot ist manuell geschützt. Bitte den aktuellen Zustand prüfen und erneut versuchen.",
+    "invalidDimensions": "Bitte positive ganze Zahlen eingeben, mit insgesamt maximal 20 Slots.",
+    "invalidMessage": "Ungültige Nachricht vom Webservice.",
+    "liveUnavailable": "Live-Verbindung nicht erreichbar. Ist Quarkus gestartet?",
+    "rejected": "Die Eingaben wurden vom Webservice abgelehnt.",
+    "backendUnavailable": "Webservice nicht erreichbar. Bitte Quarkus starten und erneut versuchen."
+  }
+}

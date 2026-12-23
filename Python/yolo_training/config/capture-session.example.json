@@ -1,0 +1,14 @@
+{
+  "session_id": "EXAMPLE_REPLACE_BEFORE_CAPTURE",
+  "split": null,
+  "captured_at": null,
+  "camera": null,
+  "distance_cm": null,
+  "lighting": null,
+  "view_angle": null,
+  "occlusion": null,
+  "shelf_rows": null,
+  "shelf_columns": null,
+  "specimens": [],
+  "notes": "Vorlage, keine durchgeführte Aufnahme. Eine zusammengehörige Aufnahmeserie bleibt in einem Split."
+}

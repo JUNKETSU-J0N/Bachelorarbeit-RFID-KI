@@ -1,0 +1,18 @@
+[project]
+name = "yolo-execution"
+version = "0.1.0"
+description = "Live-Erkennung von Citadel-Farbtoepfen"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+
+[project.optional-dependencies]
+inference = ["ultralytics==8.4.158", "torch==2.12.0", "torchvision==0.27.0", "opencv-python==4.13.0.92", "Pillow==12.3.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["live"]
+py-modules = ["main"]

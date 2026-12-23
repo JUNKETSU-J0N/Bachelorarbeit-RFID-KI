@@ -1,0 +1,52 @@
+[
+  {
+    "class_id": 0,
+    "catalogue_id": 1,
+    "name": "Abaddon Black"
+  },
+  {
+    "class_id": 1,
+    "catalogue_id": 125,
+    "name": "Retributor Armour"
+  },
+  {
+    "class_id": 2,
+    "catalogue_id": 102,
+    "name": "Macragge Blue"
+  },
+  {
+    "class_id": 3,
+    "catalogue_id": 107,
+    "name": "Moot Green"
+  },
+  {
+    "class_id": 4,
+    "catalogue_id": 178,
+    "name": "Warpstone Glow"
+  },
+  {
+    "class_id": 5,
+    "catalogue_id": 182,
+    "name": "White Scar"
+  },
+  {
+    "class_id": 6,
+    "catalogue_id": 65,
+    "name": "Flash Gitz Yellow"
+  },
+  {
+    "class_id": 7,
+    "catalogue_id": 27,
+    "name": "Brass Scorpion"
+  },
+  {
+    "class_id": 8,
+    "catalogue_id": 89,
+    "name": "Khorne Red"
+  },
+  {
+    "class_id": 9,
+    "catalogue_id": 32,
+    "name": "Caliban Green"
+  }
+]

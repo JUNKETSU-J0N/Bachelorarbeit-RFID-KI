@@ -1,0 +1,3 @@
+# Preserve the exact bytes covered by release-manifest.json.
+* -text
+*.pt binary

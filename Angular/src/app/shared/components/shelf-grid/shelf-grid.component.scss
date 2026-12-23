@@ -1,0 +1,20 @@
+.grid-scroll { overflow-x: auto; padding: 4px 0 16px; }
+.shelf-grid { display: grid; gap: 16px; }
+mat-card { border-radius: 20px; min-height: 175px; color: var(--mat-sys-on-surface-variant); }
+mat-card.occupied { border-color: transparent; }
+.slot-number { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+h2 { font-size: 18px; line-height: 1.4; margin: 20px 0 12px; overflow-wrap: anywhere; }
+p { font-size: 13px; margin: 6px 0; }
+.hex { font-family: monospace; }
+mat-card { cursor: pointer; position: relative; }
+mat-card:focus-visible { outline: 3px solid var(--mat-sys-primary); outline-offset: 3px; }
+mat-card.manual { border: 2px solid currentColor; }
+.card-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+svg { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.manual-label { display: flex; align-items: flex-start; gap: 6px; font-weight: 600; line-height: 1.4; margin-top: 12px; }
+.manual-label svg { width: 16px; height: 16px; margin-top: 1px; }
+.manual-label span { min-width: 0; overflow-wrap: anywhere; }
+.source-label { display: flex; align-items: flex-start; gap: 6px; line-height: 1.4; }
+.source-label svg { width: 16px; height: 16px; margin-top: 1px; }
+.source-label span { min-width: 0; overflow-wrap: anywhere; }
+.tag-code { font-family: monospace; overflow-wrap: anywhere; }

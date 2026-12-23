@@ -1,0 +1,27 @@
+<header>
+  <div>
+    <h1>{{ (mode() === 'ki' ? 'navigation.ki' : 'navigation.rfid') | translate }}</h1>
+    <p>{{ 'shelf.dimensions' | translate:{rows: shelf.configuration().rows, columns: shelf.configuration().columns, slots: shelf.slots().length} }}</p>
+  </div>
+  <a mat-stroked-button routerLink="/regalkonfiguration">{{ 'shelf.configure' | translate }}</a>
+</header>
+<p class="status" role="status">{{ (shelf.connection() === 'connected' ? 'shelf.connected' : 'shelf.disconnected') | translate }}</p>
+@if (shelf.error()) { <p role="alert">{{ shelf.error() | translate }}</p> }
+@if (shelf.mode() !== mode()) {
+  <p>{{ 'shelf.modeInactive' | translate }}</p>
+  <button mat-flat-button (click)="activate(mode())" [disabled]="shelf.busy()">{{ 'shelf.activateMode' | translate }}</button>
+} @else {
+  @if (mode() === 'rfid') {
+    <section class="scan-panel">
+      <p>{{ 'rfid.scanHint' | translate }}</p>
+      <button mat-flat-button (click)="scan()" [disabled]="shelf.busy() || !shelf.loaded()">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7" width="9" height="10" rx="2"/><path d="M15 8a6 6 0 0 1 0 8M18 4a12 12 0 0 1 0 16"/></svg>
+        {{ (shelf.busy() ? 'rfid.scanning' : 'rfid.scan') | translate }}
+      </button>
+      @if (shelf.scanResult(); as result) {
+        <p role="status">{{ ('rfid.result.' + result.action) | translate:{name: scanColour() ?? ('shelf.unknown' | translate), code: result.tagCode, slot: result.slot} }}</p>
+      }
+    </section>
+  } @else { <p>{{ 'shelf.modeActive' | translate }}</p> }
+  <app-shelf-grid [showConfidence]="mode() === 'ki'" />
+}

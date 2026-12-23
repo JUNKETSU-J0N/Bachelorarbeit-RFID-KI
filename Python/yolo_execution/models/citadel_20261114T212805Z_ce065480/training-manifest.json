@@ -1,0 +1,165 @@
+{
+  "status": "completed",
+  "started_at": "2026-11-14T21:28:05.033048+00:00",
+  "config": {
+    "dataset": "datasets/citadel-development-02",
+    "model": "models/pretrained/yolov8n.pt",
+    "epochs": 120,
+    "imgsz": 960,
+    "batch": 2,
+    "device": "0",
+    "workers": 0,
+    "seed": 42,
+    "patience": 30,
+    "amp": false,
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "hsv_v": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "scale": 0.1,
+    "translate": 0.05
+  },
+  "dataset": "Python/yolo_training/datasets/citadel-development-02",
+  "dataset_report": {
+    "train": {
+      "images": 355,
+      "objects_per_class": [
+        124,
+        133,
+        131,
+        105,
+        137,
+        131,
+        131,
+        111,
+        113,
+        89
+      ],
+      "backgrounds": 2
+    },
+    "val": {
+      "images": 63,
+      "objects_per_class": [
+        8,
+        6,
+        11,
+        4,
+        12,
+        14,
+        14,
+        11,
+        7,
+        12
+      ],
+      "backgrounds": 7
+    },
+    "test": {
+      "images": 28,
+      "objects_per_class": [
+        4,
+        12,
+        10,
+        15,
+        10,
+        7,
+        8,
+        7,
+        5,
+        20
+      ],
+      "backgrounds": 0
+    },
+    "fingerprint_sha256": "615b32fae61f84233ca9dd8e5f7b6756621f13dd71509b66305523eda19a194e"
+  },
+  "environment": {
+    "python": "3.12.0",
+    "torch": "2.12.0+cu126",
+    "torchvision": "0.27.0+cu126",
+    "cuda_runtime": "12.6",
+    "device": "cuda:0",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "kernel_check": true
+  },
+  "ultralytics": "8.4.158",
+  "classes": [
+    {
+      "class_id": 0,
+      "catalogue_id": 1,
+      "name": "Abaddon Black"
+    },
+    {
+      "class_id": 1,
+      "catalogue_id": 125,
+      "name": "Retributor Armour"
+    },
+    {
+      "class_id": 2,
+      "catalogue_id": 102,
+      "name": "Macragge Blue"
+    },
+    {
+      "class_id": 3,
+      "catalogue_id": 107,
+      "name": "Moot Green"
+    },
+    {
+      "class_id": 4,
+      "catalogue_id": 178,
+      "name": "Warpstone Glow"
+    },
+    {
+      "class_id": 5,
+      "catalogue_id": 182,
+      "name": "White Scar"
+    },
+    {
+      "class_id": 6,
+      "catalogue_id": 65,
+      "name": "Flash Gitz Yellow"
+    },
+    {
+      "class_id": 7,
+      "catalogue_id": 27,
+      "name": "Brass Scorpion"
+    },
+    {
+      "class_id": 8,
+      "catalogue_id": 89,
+      "name": "Khorne Red"
+    },
+    {
+      "class_id": 9,
+      "catalogue_id": 32,
+      "name": "Caliban Green"
+    }
+  ],
+  "pretrained_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+  "effective_settings": {
+    "epochs": 120,
+    "imgsz": 960,
+    "batch": 2,
+    "device": "0",
+    "workers": 0,
+    "seed": 42,
+    "patience": 30,
+    "amp": false,
+    "hsv_h": 0.0,
+    "hsv_s": 0.0,
+    "hsv_v": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "scale": 0.1,
+    "translate": 0.05,
+    "val": true,
+    "save": true,
+    "split": "val",
+    "plots": true
+  },
+  "bundle": "Python/yolo_execution/models/citadel_20261114T212805Z_ce065480",
+  "finished_at": "2026-11-14T21:57:23.596806+00:00"
+}

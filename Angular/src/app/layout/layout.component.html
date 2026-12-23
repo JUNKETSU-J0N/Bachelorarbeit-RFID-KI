@@ -1,0 +1,9 @@
+<app-toolbar [navigationOpened]="navigation.opened" (menuToggle)="navigation.toggle()" />
+<mat-sidenav-container class="layout">
+  <mat-sidenav #navigation id="navigation" mode="side" opened>
+    <app-sidenav />
+  </mat-sidenav>
+  <mat-sidenav-content>
+    <main><router-outlet /></main>
+  </mat-sidenav-content>
+</mat-sidenav-container>

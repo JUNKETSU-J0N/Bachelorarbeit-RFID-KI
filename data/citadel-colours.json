@@ -1,0 +1,2908 @@
+{
+  "type": 3,
+  "name": "Citadel Colours (B&C 189)",
+  "colors": [
+    {
+      "id": 1,
+      "name": "Abaddon Black",
+      "hex": "#231F20",
+      "rgb": "35,31,32",
+      "category": "black",
+      "tagPrefix": "CBLK001",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 345,
+        "saturation": 0.114,
+        "value": 0.137
+      }
+    },
+    {
+      "id": 2,
+      "name": "Administratum Grey",
+      "hex": "#949B94",
+      "rgb": "148,155,148",
+      "category": "grey",
+      "tagPrefix": "CGRY002",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 120,
+        "saturation": 0.045,
+        "value": 0.608
+      }
+    },
+    {
+      "id": 3,
+      "name": "Agrax Earthshade",
+      "hex": "#5A543C",
+      "rgb": "90,84,60",
+      "category": "brown",
+      "tagPrefix": "CBRN003",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 48,
+        "saturation": 0.333,
+        "value": 0.353
+      }
+    },
+    {
+      "id": 4,
+      "name": "Agrellan Badland",
+      "hex": "#A17359",
+      "rgb": "161,115,89",
+      "category": "brown",
+      "tagPrefix": "CBRN004",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 21.7,
+        "saturation": 0.447,
+        "value": 0.631
+      }
+    },
+    {
+      "id": 5,
+      "name": "Agrellan Earth",
+      "hex": "#92816D",
+      "rgb": "146,129,109",
+      "category": "brown",
+      "tagPrefix": "CBRN005",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 32.4,
+        "saturation": 0.253,
+        "value": 0.573
+      }
+    },
+    {
+      "id": 6,
+      "name": "Ahriman Blue",
+      "hex": "#00A5B9",
+      "rgb": "0,165,185",
+      "category": "blue",
+      "tagPrefix": "CBLU006",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 186.5,
+        "saturation": 1,
+        "value": 0.725
+      }
+    },
+    {
+      "id": 7,
+      "name": "Alaitoc Blue",
+      "hex": "#295788",
+      "rgb": "41,87,136",
+      "category": "blue",
+      "tagPrefix": "CBLU007",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 210.9,
+        "saturation": 0.699,
+        "value": 0.533
+      }
+    },
+    {
+      "id": 8,
+      "name": "Altdorf Guard Blue",
+      "hex": "#1F56A8",
+      "rgb": "31,86,168",
+      "category": "blue",
+      "tagPrefix": "CBLU008",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 215.9,
+        "saturation": 0.815,
+        "value": 0.659
+      }
+    },
+    {
+      "id": 9,
+      "name": "Armageddon Dunes",
+      "hex": "#FCAF09",
+      "rgb": "252,175,9",
+      "category": "orange",
+      "tagPrefix": "CORG009",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 41,
+        "saturation": 0.964,
+        "value": 0.988
+      }
+    },
+    {
+      "id": 10,
+      "name": "Armageddon Dust",
+      "hex": "#CBAD0D",
+      "rgb": "203,173,13",
+      "category": "yellow",
+      "tagPrefix": "CYLW010",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 50.5,
+        "saturation": 0.936,
+        "value": 0.796
+      }
+    },
+    {
+      "id": 11,
+      "name": "Astorath Red",
+      "hex": "#962F28",
+      "rgb": "150,47,40",
+      "category": "red",
+      "tagPrefix": "CRED011",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 3.8,
+        "saturation": 0.733,
+        "value": 0.588
+      }
+    },
+    {
+      "id": 12,
+      "name": "Astrogranite",
+      "hex": "#787878",
+      "rgb": "120,120,120",
+      "category": "grey",
+      "tagPrefix": "CGRY012",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0,
+        "value": 0.471
+      }
+    },
+    {
+      "id": 13,
+      "name": "Astrogranite Debris",
+      "hex": "#77726E",
+      "rgb": "119,114,110",
+      "category": "grey",
+      "tagPrefix": "CGRY013",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 26.7,
+        "saturation": 0.076,
+        "value": 0.467
+      }
+    },
+    {
+      "id": 14,
+      "name": "Athonian Camoshade",
+      "hex": "#798C3D",
+      "rgb": "121,140,61",
+      "category": "green",
+      "tagPrefix": "CGRN014",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 74.4,
+        "saturation": 0.564,
+        "value": 0.549
+      }
+    },
+    {
+      "id": 15,
+      "name": "Auric Armour Gold",
+      "hex": "#E9C278",
+      "rgb": "233,194,120",
+      "category": "orange",
+      "tagPrefix": "CORG015",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 39.3,
+        "saturation": 0.485,
+        "value": 0.914
+      }
+    },
+    {
+      "id": 16,
+      "name": "Averland Sunset",
+      "hex": "#FCB825",
+      "rgb": "252,184,37",
+      "category": "orange",
+      "tagPrefix": "CORG016",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 41,
+        "saturation": 0.853,
+        "value": 0.988
+      }
+    },
+    {
+      "id": 17,
+      "name": "Baharroth Blue",
+      "hex": "#78C4C7",
+      "rgb": "120,196,199",
+      "category": "blue",
+      "tagPrefix": "CBLU017",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 182.3,
+        "saturation": 0.397,
+        "value": 0.78
+      }
+    },
+    {
+      "id": 18,
+      "name": "Balor Brown",
+      "hex": "#8B5910",
+      "rgb": "139,89,16",
+      "category": "brown",
+      "tagPrefix": "CBRN018",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 35.6,
+        "saturation": 0.885,
+        "value": 0.545
+      }
+    },
+    {
+      "id": 19,
+      "name": "Balthasar Gold",
+      "hex": "#87542F",
+      "rgb": "135,84,47",
+      "category": "brown",
+      "tagPrefix": "CBRN019",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 25.2,
+        "saturation": 0.652,
+        "value": 0.529
+      }
+    },
+    {
+      "id": 20,
+      "name": "Baneblade Brown",
+      "hex": "#927F6E",
+      "rgb": "146,127,110",
+      "category": "brown",
+      "tagPrefix": "CBRN020",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 28.3,
+        "saturation": 0.247,
+        "value": 0.573
+      }
+    },
+    {
+      "id": 21,
+      "name": "Bestigor Flesh",
+      "hex": "#D28B57",
+      "rgb": "210,139,87",
+      "category": "orange",
+      "tagPrefix": "CORG021",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 25.4,
+        "saturation": 0.586,
+        "value": 0.824
+      }
+    },
+    {
+      "id": 22,
+      "name": "Biel‑Tan Green",
+      "hex": "#479259",
+      "rgb": "71,146,89",
+      "category": "green",
+      "tagPrefix": "CGRN022",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 134.4,
+        "saturation": 0.514,
+        "value": 0.573
+      }
+    },
+    {
+      "id": 23,
+      "name": "Blackfire Earth",
+      "hex": "#F8902F",
+      "rgb": "248,144,47",
+      "category": "orange",
+      "tagPrefix": "CORG023",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 29,
+        "saturation": 0.81,
+        "value": 0.973
+      }
+    },
+    {
+      "id": 24,
+      "name": "Blood for the Blood God",
+      "hex": "#581011",
+      "rgb": "88,16,17",
+      "category": "red",
+      "tagPrefix": "CRED024",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 359.2,
+        "saturation": 0.818,
+        "value": 0.345
+      }
+    },
+    {
+      "id": 25,
+      "name": "Bloodletter",
+      "hex": "#CB2924",
+      "rgb": "203,41,36",
+      "category": "red",
+      "tagPrefix": "CRED025",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 1.8,
+        "saturation": 0.823,
+        "value": 0.796
+      }
+    },
+    {
+      "id": 26,
+      "name": "Blue Horror",
+      "hex": "#A2BAD2",
+      "rgb": "162,186,210",
+      "category": "blue",
+      "tagPrefix": "CBLU026",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 210,
+        "saturation": 0.229,
+        "value": 0.824
+      }
+    },
+    {
+      "id": 27,
+      "name": "Brass Scorpion",
+      "hex": "#B7895F",
+      "rgb": "183,137,95",
+      "category": "brown",
+      "tagPrefix": "CBRN027",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 28.6,
+        "saturation": 0.481,
+        "value": 0.718
+      }
+    },
+    {
+      "id": 28,
+      "name": "Bugman’s Glow",
+      "hex": "#845045",
+      "rgb": "132,80,69",
+      "category": "brown",
+      "tagPrefix": "CBRN028",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 10.5,
+        "saturation": 0.477,
+        "value": 0.518
+      }
+    },
+    {
+      "id": 29,
+      "name": "Cadian Fleshtone",
+      "hex": "#C87958",
+      "rgb": "200,121,88",
+      "category": "orange",
+      "tagPrefix": "CORG029",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 17.7,
+        "saturation": 0.56,
+        "value": 0.784
+      }
+    },
+    {
+      "id": 30,
+      "name": "Caledor Sky",
+      "hex": "#396F9E",
+      "rgb": "57,111,158",
+      "category": "blue",
+      "tagPrefix": "CBLU030",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 207.9,
+        "saturation": 0.639,
+        "value": 0.62
+      }
+    },
+    {
+      "id": 31,
+      "name": "Calgar Blue",
+      "hex": "#4273B8",
+      "rgb": "66,115,184",
+      "category": "blue",
+      "tagPrefix": "CBLU031",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 215.1,
+        "saturation": 0.641,
+        "value": 0.722
+      }
+    },
+    {
+      "id": 32,
+      "name": "Caliban Green",
+      "hex": "#00401E",
+      "rgb": "0,64,30",
+      "category": "green",
+      "tagPrefix": "CGRN032",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 148.1,
+        "saturation": 1,
+        "value": 0.251
+      }
+    },
+    {
+      "id": 33,
+      "name": "Carroburg Crimson",
+      "hex": "#9A4073",
+      "rgb": "154,64,115",
+      "category": "violet",
+      "tagPrefix": "CVIO033",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 326,
+        "saturation": 0.584,
+        "value": 0.604
+      }
+    },
+    {
+      "id": 34,
+      "name": "Casandora Yellow",
+      "hex": "#F1CB4E",
+      "rgb": "241,203,78",
+      "category": "yellow",
+      "tagPrefix": "CYLW034",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 46,
+        "saturation": 0.676,
+        "value": 0.945
+      }
+    },
+    {
+      "id": 35,
+      "name": "Castellan Green",
+      "hex": "#304921",
+      "rgb": "48,73,33",
+      "category": "green",
+      "tagPrefix": "CGRN035",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 97.5,
+        "saturation": 0.548,
+        "value": 0.286
+      }
+    },
+    {
+      "id": 36,
+      "name": "Celestra Grey",
+      "hex": "#90A8A8",
+      "rgb": "144,168,168",
+      "category": "grey",
+      "tagPrefix": "CGRY036",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 180,
+        "saturation": 0.143,
+        "value": 0.659
+      }
+    },
+    {
+      "id": 37,
+      "name": "Ceramite White",
+      "hex": "#FFFFFF",
+      "rgb": "255,255,255",
+      "category": "white",
+      "tagPrefix": "CWHT037",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0,
+        "value": 1
+      }
+    },
+    {
+      "id": 38,
+      "name": "Changeling Pink",
+      "hex": "#F4AFCE",
+      "rgb": "244,175,206",
+      "category": "pink",
+      "tagPrefix": "CPNK038",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 333,
+        "saturation": 0.283,
+        "value": 0.957
+      }
+    },
+    {
+      "id": 39,
+      "name": "Chaos Black",
+      "hex": "#000000",
+      "rgb": "0,0,0",
+      "category": "black",
+      "tagPrefix": "CBLK039",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0,
+        "value": 0
+      }
+    },
+    {
+      "id": 40,
+      "name": "Chronus Blue",
+      "hex": "#6E97CF",
+      "rgb": "110,151,207",
+      "category": "blue",
+      "tagPrefix": "CBLU040",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 214.6,
+        "saturation": 0.469,
+        "value": 0.812
+      }
+    },
+    {
+      "id": 41,
+      "name": "Coelia Greenshade",
+      "hex": "#4A7F79",
+      "rgb": "74,127,121",
+      "category": "green",
+      "tagPrefix": "CGRN041",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 173.2,
+        "saturation": 0.417,
+        "value": 0.498
+      }
+    },
+    {
+      "id": 42,
+      "name": "Corax White",
+      "hex": "#FFFFFF",
+      "rgb": "255,255,255",
+      "category": "white",
+      "tagPrefix": "CWHT042",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0,
+        "value": 1
+      }
+    },
+    {
+      "id": 43,
+      "name": "Daemonette Hide",
+      "hex": "#696685",
+      "rgb": "105,102,133",
+      "category": "violet",
+      "tagPrefix": "CVIO043",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 245.8,
+        "saturation": 0.233,
+        "value": 0.522
+      }
+    },
+    {
+      "id": 44,
+      "name": "Dark Reaper",
+      "hex": "#3C5051",
+      "rgb": "60,80,81",
+      "category": "blue",
+      "tagPrefix": "CBLU044",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 182.9,
+        "saturation": 0.259,
+        "value": 0.318
+      }
+    },
+    {
+      "id": 45,
+      "name": "Dawnstone",
+      "hex": "#70756E",
+      "rgb": "112,117,110",
+      "category": "grey",
+      "tagPrefix": "CGRY045",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 102.9,
+        "saturation": 0.06,
+        "value": 0.459
+      }
+    },
+    {
+      "id": 46,
+      "name": "Death Guard Green",
+      "hex": "#9C9171",
+      "rgb": "156,145,113",
+      "category": "green",
+      "tagPrefix": "CGRN046",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 44.7,
+        "saturation": 0.276,
+        "value": 0.612
+      }
+    },
+    {
+      "id": 47,
+      "name": "Deathclaw Brown",
+      "hex": "#B36853",
+      "rgb": "179,104,83",
+      "category": "brown",
+      "tagPrefix": "CBRN047",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 13.1,
+        "saturation": 0.536,
+        "value": 0.702
+      }
+    },
+    {
+      "id": 48,
+      "name": "Deathworld Forest",
+      "hex": "#5D6732",
+      "rgb": "93,103,50",
+      "category": "green",
+      "tagPrefix": "CGRN048",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 71.3,
+        "saturation": 0.515,
+        "value": 0.404
+      }
+    },
+    {
+      "id": 49,
+      "name": "Dechala Lilac",
+      "hex": "#B59ECC",
+      "rgb": "181,158,204",
+      "category": "violet",
+      "tagPrefix": "CVIO049",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 270,
+        "saturation": 0.225,
+        "value": 0.8
+      }
+    },
+    {
+      "id": 50,
+      "name": "Deepkin Flesh",
+      "hex": "#D2D4C7",
+      "rgb": "210,212,199",
+      "category": "grey",
+      "tagPrefix": "CGRY050",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 69.2,
+        "saturation": 0.061,
+        "value": 0.831
+      }
+    },
+    {
+      "id": 51,
+      "name": "Doombull Brown",
+      "hex": "#5D000A",
+      "rgb": "93,0,10",
+      "category": "brown",
+      "tagPrefix": "CBRN051",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 353.5,
+        "saturation": 1,
+        "value": 0.365
+      }
+    },
+    {
+      "id": 52,
+      "name": "Dorn Yellow",
+      "hex": "#E3D28C",
+      "rgb": "227,210,140",
+      "category": "yellow",
+      "tagPrefix": "CYLW052",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 48.3,
+        "saturation": 0.383,
+        "value": 0.89
+      }
+    },
+    {
+      "id": 53,
+      "name": "Drakenhof Nightshade",
+      "hex": "#3B5997",
+      "rgb": "59,89,151",
+      "category": "blue",
+      "tagPrefix": "CBLU053",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 220.4,
+        "saturation": 0.609,
+        "value": 0.592
+      }
+    },
+    {
+      "id": 54,
+      "name": "Dryad Bark",
+      "hex": "#34312C",
+      "rgb": "52,49,44",
+      "category": "brown",
+      "tagPrefix": "CBRN054",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 37.5,
+        "saturation": 0.154,
+        "value": 0.204
+      }
+    },
+    {
+      "id": 55,
+      "name": "Druchii Violet",
+      "hex": "#6A397B",
+      "rgb": "106,57,123",
+      "category": "violet",
+      "tagPrefix": "CVIO055",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 284.5,
+        "saturation": 0.537,
+        "value": 0.482
+      }
+    },
+    {
+      "id": 56,
+      "name": "Eldar Flesh",
+      "hex": "#EDC184",
+      "rgb": "237,193,132",
+      "category": "orange",
+      "tagPrefix": "CORG056",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 34.9,
+        "saturation": 0.443,
+        "value": 0.929
+      }
+    },
+    {
+      "id": 57,
+      "name": "Elysian Green",
+      "hex": "#758E3A",
+      "rgb": "117,142,58",
+      "category": "green",
+      "tagPrefix": "CGRN057",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 77.9,
+        "saturation": 0.592,
+        "value": 0.557
+      }
+    },
+    {
+      "id": 58,
+      "name": "Emperor’s Children",
+      "hex": "#B94278",
+      "rgb": "185,66,120",
+      "category": "pink",
+      "tagPrefix": "CPNK058",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 332.8,
+        "saturation": 0.643,
+        "value": 0.725
+      }
+    },
+    {
+      "id": 59,
+      "name": "Eshin Grey",
+      "hex": "#4A4F53",
+      "rgb": "74,79,83",
+      "category": "grey",
+      "tagPrefix": "CGRY059",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 206.7,
+        "saturation": 0.108,
+        "value": 0.325
+      }
+    },
+    {
+      "id": 60,
+      "name": "Etherium Blue",
+      "hex": "#A1B9D1",
+      "rgb": "161,185,209",
+      "category": "blue",
+      "tagPrefix": "CBLU060",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 210,
+        "saturation": 0.23,
+        "value": 0.82
+      }
+    },
+    {
+      "id": 61,
+      "name": "Evil Sunz Scarlet",
+      "hex": "#C21920",
+      "rgb": "194,25,32",
+      "category": "red",
+      "tagPrefix": "CRED061",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 357.5,
+        "saturation": 0.871,
+        "value": 0.761
+      }
+    },
+    {
+      "id": 62,
+      "name": "The Fang",
+      "hex": "#436276",
+      "rgb": "67,98,118",
+      "category": "blue",
+      "tagPrefix": "CBLU062",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 203.5,
+        "saturation": 0.432,
+        "value": 0.463
+      }
+    },
+    {
+      "id": 63,
+      "name": "Fenrisian Grey",
+      "hex": "#709CB7",
+      "rgb": "112,156,183",
+      "category": "blue",
+      "tagPrefix": "CBLU063",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 202.8,
+        "saturation": 0.388,
+        "value": 0.718
+      }
+    },
+    {
+      "id": 64,
+      "name": "Fire Dragon Bright",
+      "hex": "#F58651",
+      "rgb": "245,134,81",
+      "category": "orange",
+      "tagPrefix": "CORG064",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 19.4,
+        "saturation": 0.669,
+        "value": 0.961
+      }
+    },
+    {
+      "id": 65,
+      "name": "Flash Gitz Yellow",
+      "hex": "#FFF200",
+      "rgb": "255,242,0",
+      "category": "yellow",
+      "tagPrefix": "CYLW065",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 56.9,
+        "saturation": 1,
+        "value": 1
+      }
+    },
+    {
+      "id": 66,
+      "name": "Flayed One Flesh",
+      "hex": "#CBB48B",
+      "rgb": "203,180,139",
+      "category": "brown",
+      "tagPrefix": "CBRN066",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 38.4,
+        "saturation": 0.315,
+        "value": 0.796
+      }
+    },
+    {
+      "id": 67,
+      "name": "Fuegan Orange",
+      "hex": "#AD6E38",
+      "rgb": "173,110,56",
+      "category": "brown",
+      "tagPrefix": "CBRN067",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 27.7,
+        "saturation": 0.676,
+        "value": 0.678
+      }
+    },
+    {
+      "id": 68,
+      "name": "Fulgrim Pink",
+      "hex": "#F4AFCC",
+      "rgb": "244,175,204",
+      "category": "pink",
+      "tagPrefix": "CPNK068",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 334.8,
+        "saturation": 0.283,
+        "value": 0.957
+      }
+    },
+    {
+      "id": 69,
+      "name": "Fulgurite Copper",
+      "hex": "#BA8F6D",
+      "rgb": "186,143,109",
+      "category": "brown",
+      "tagPrefix": "CBRN069",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 26.5,
+        "saturation": 0.414,
+        "value": 0.729
+      }
+    },
+    {
+      "id": 70,
+      "name": "Gauss Blaster Green",
+      "hex": "#84C2A9",
+      "rgb": "132,194,169",
+      "category": "green",
+      "tagPrefix": "CGRN070",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 155.8,
+        "saturation": 0.32,
+        "value": 0.761
+      }
+    },
+    {
+      "id": 71,
+      "name": "Gehenna’s Gold",
+      "hex": "#D49761",
+      "rgb": "212,151,97",
+      "category": "orange",
+      "tagPrefix": "CORG071",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 28.2,
+        "saturation": 0.542,
+        "value": 0.831
+      }
+    },
+    {
+      "id": 72,
+      "name": "Genestealer Purple",
+      "hex": "#7761AA",
+      "rgb": "119,97,170",
+      "category": "violet",
+      "tagPrefix": "CVIO072",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 258.1,
+        "saturation": 0.429,
+        "value": 0.667
+      }
+    },
+    {
+      "id": 73,
+      "name": "Golden Griffon",
+      "hex": "#C6B791",
+      "rgb": "198,183,145",
+      "category": "brown",
+      "tagPrefix": "CBRN073",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 43,
+        "saturation": 0.268,
+        "value": 0.776
+      }
+    },
+    {
+      "id": 74,
+      "name": "Golgfag Brown",
+      "hex": "#8B5435",
+      "rgb": "139,84,53",
+      "category": "brown",
+      "tagPrefix": "CBRN074",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 21.6,
+        "saturation": 0.619,
+        "value": 0.545
+      }
+    },
+    {
+      "id": 75,
+      "name": "Gorthor Brown",
+      "hex": "#654641",
+      "rgb": "101,70,65",
+      "category": "brown",
+      "tagPrefix": "CBRN075",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 8.3,
+        "saturation": 0.356,
+        "value": 0.396
+      }
+    },
+    {
+      "id": 76,
+      "name": "Guilliman Blue",
+      "hex": "#2E83C6",
+      "rgb": "46,131,198",
+      "category": "blue",
+      "tagPrefix": "CBLU076",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 206.4,
+        "saturation": 0.768,
+        "value": 0.776
+      }
+    },
+    {
+      "id": 77,
+      "name": "Hashut Copper",
+      "hex": "#C69169",
+      "rgb": "198,145,105",
+      "category": "brown",
+      "tagPrefix": "CBRN077",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 25.8,
+        "saturation": 0.47,
+        "value": 0.776
+      }
+    },
+    {
+      "id": 78,
+      "name": "Hellion Green",
+      "hex": "#83C3A9",
+      "rgb": "131,195,169",
+      "category": "green",
+      "tagPrefix": "CGRN078",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 155.6,
+        "saturation": 0.328,
+        "value": 0.765
+      }
+    },
+    {
+      "id": 79,
+      "name": "Hexos Palesun",
+      "hex": "#F1DCA3",
+      "rgb": "241,220,163",
+      "category": "orange",
+      "tagPrefix": "CORG079",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 43.8,
+        "saturation": 0.324,
+        "value": 0.945
+      }
+    },
+    {
+      "id": 80,
+      "name": "Hexwraith Flame",
+      "hex": "#00AA5C",
+      "rgb": "0,170,92",
+      "category": "green",
+      "tagPrefix": "CGRN080",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 152.5,
+        "saturation": 1,
+        "value": 0.667
+      }
+    },
+    {
+      "id": 81,
+      "name": "Hoeth Blue",
+      "hex": "#4C7FB4",
+      "rgb": "76,127,180",
+      "category": "blue",
+      "tagPrefix": "CBLU081",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 210.6,
+        "saturation": 0.578,
+        "value": 0.706
+      }
+    },
+    {
+      "id": 82,
+      "name": "Imrik Blue",
+      "hex": "#4F8DBE",
+      "rgb": "79,141,190",
+      "category": "blue",
+      "tagPrefix": "CBLU082",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 206.5,
+        "saturation": 0.584,
+        "value": 0.745
+      }
+    },
+    {
+      "id": 83,
+      "name": "Incubi Darkness",
+      "hex": "#0B4849",
+      "rgb": "11,72,73",
+      "category": "blue",
+      "tagPrefix": "CBLU083",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 181,
+        "saturation": 0.849,
+        "value": 0.286
+      }
+    },
+    {
+      "id": 84,
+      "name": "Ironbreaker",
+      "hex": "#94999D",
+      "rgb": "148,153,157",
+      "category": "grey",
+      "tagPrefix": "CGRY084",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 206.7,
+        "saturation": 0.057,
+        "value": 0.616
+      }
+    },
+    {
+      "id": 85,
+      "name": "Jokaero Orange",
+      "hex": "#EE3823",
+      "rgb": "238,56,35",
+      "category": "orange",
+      "tagPrefix": "CORG085",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 6.2,
+        "saturation": 0.853,
+        "value": 0.933
+      }
+    },
+    {
+      "id": 86,
+      "name": "Kabalite Green",
+      "hex": "#028D66",
+      "rgb": "2,141,102",
+      "category": "green",
+      "tagPrefix": "CGRN086",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 163.2,
+        "saturation": 0.986,
+        "value": 0.553
+      }
+    },
+    {
+      "id": 87,
+      "name": "Kantor Blue",
+      "hex": "#002051",
+      "rgb": "0,32,81",
+      "category": "blue",
+      "tagPrefix": "CBLU087",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 216.3,
+        "saturation": 1,
+        "value": 0.318
+      }
+    },
+    {
+      "id": 88,
+      "name": "Karak Stone",
+      "hex": "#BB9662",
+      "rgb": "187,150,98",
+      "category": "brown",
+      "tagPrefix": "CBRN088",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 35.1,
+        "saturation": 0.476,
+        "value": 0.733
+      }
+    },
+    {
+      "id": 89,
+      "name": "Khorne Red",
+      "hex": "#6A0002",
+      "rgb": "106,0,2",
+      "category": "red",
+      "tagPrefix": "CRED089",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 358.9,
+        "saturation": 1,
+        "value": 0.416
+      }
+    },
+    {
+      "id": 90,
+      "name": "Kindleflame",
+      "hex": "#EFB494",
+      "rgb": "239,180,148",
+      "category": "orange",
+      "tagPrefix": "CORG090",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 21.1,
+        "saturation": 0.381,
+        "value": 0.937
+      }
+    },
+    {
+      "id": 91,
+      "name": "Kislev Flesh",
+      "hex": "#D6A876",
+      "rgb": "214,168,118",
+      "category": "brown",
+      "tagPrefix": "CBRN091",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 31.3,
+        "saturation": 0.449,
+        "value": 0.839
+      }
+    },
+    {
+      "id": 92,
+      "name": "Krieg Khaki",
+      "hex": "#B7AD78",
+      "rgb": "183,173,120",
+      "category": "brown",
+      "tagPrefix": "CBRN092",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 50.5,
+        "saturation": 0.344,
+        "value": 0.718
+      }
+    },
+    {
+      "id": 93,
+      "name": "Lamenters Yellow",
+      "hex": "#FBF44C",
+      "rgb": "251,244,76",
+      "category": "yellow",
+      "tagPrefix": "CYLW093",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 57.6,
+        "saturation": 0.697,
+        "value": 0.984
+      }
+    },
+    {
+      "id": 94,
+      "name": "Leadbelcher",
+      "hex": "#475659",
+      "rgb": "71,86,89",
+      "category": "grey",
+      "tagPrefix": "CGRY094",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 190,
+        "saturation": 0.202,
+        "value": 0.349
+      }
+    },
+    {
+      "id": 95,
+      "name": "Liberator Gold",
+      "hex": "#D5C4AA",
+      "rgb": "213,196,170",
+      "category": "brown",
+      "tagPrefix": "CBRN095",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 36.3,
+        "saturation": 0.202,
+        "value": 0.835
+      }
+    },
+    {
+      "id": 96,
+      "name": "Longbeard Grey",
+      "hex": "#B4AEAE",
+      "rgb": "180,174,174",
+      "category": "grey",
+      "tagPrefix": "CGRY096",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0.033,
+        "value": 0.706
+      }
+    },
+    {
+      "id": 97,
+      "name": "Loren Forest",
+      "hex": "#51702D",
+      "rgb": "81,112,45",
+      "category": "green",
+      "tagPrefix": "CGRN097",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 87.8,
+        "saturation": 0.598,
+        "value": 0.439
+      }
+    },
+    {
+      "id": 98,
+      "name": "Lothern Blue",
+      "hex": "#33A2CF",
+      "rgb": "51,162,207",
+      "category": "blue",
+      "tagPrefix": "CBLU098",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 197.3,
+        "saturation": 0.754,
+        "value": 0.812
+      }
+    },
+    {
+      "id": 99,
+      "name": "Lucius Lilac",
+      "hex": "#B69FCB",
+      "rgb": "182,159,203",
+      "category": "violet",
+      "tagPrefix": "CVIO099",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 271.4,
+        "saturation": 0.217,
+        "value": 0.796
+      }
+    },
+    {
+      "id": 100,
+      "name": "Lugganath Orange",
+      "hex": "#F89E86",
+      "rgb": "248,158,134",
+      "category": "orange",
+      "tagPrefix": "CORG100",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 12.6,
+        "saturation": 0.46,
+        "value": 0.973
+      }
+    },
+    {
+      "id": 101,
+      "name": "Lustrian Undergrowth",
+      "hex": "#709811",
+      "rgb": "112,152,17",
+      "category": "green",
+      "tagPrefix": "CGRN101",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 77.8,
+        "saturation": 0.888,
+        "value": 0.596
+      }
+    },
+    {
+      "id": 102,
+      "name": "Macragge Blue",
+      "hex": "#0D407F",
+      "rgb": "13,64,127",
+      "category": "blue",
+      "tagPrefix": "CBLU102",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 213.2,
+        "saturation": 0.898,
+        "value": 0.498
+      }
+    },
+    {
+      "id": 103,
+      "name": "Martian Ironcrust",
+      "hex": "#F5945D",
+      "rgb": "245,148,93",
+      "category": "orange",
+      "tagPrefix": "CORG103",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 21.7,
+        "saturation": 0.62,
+        "value": 0.961
+      }
+    },
+    {
+      "id": 104,
+      "name": "Martian Ironearth",
+      "hex": "#935442",
+      "rgb": "147,84,66",
+      "category": "brown",
+      "tagPrefix": "CBRN104",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 13.3,
+        "saturation": 0.551,
+        "value": 0.576
+      }
+    },
+    {
+      "id": 105,
+      "name": "Mechanicus Standard Grey",
+      "hex": "#3D4B4E",
+      "rgb": "61,75,78",
+      "category": "grey",
+      "tagPrefix": "CGRY105",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 190.6,
+        "saturation": 0.218,
+        "value": 0.306
+      }
+    },
+    {
+      "id": 106,
+      "name": "Mephiston Red",
+      "hex": "#991115",
+      "rgb": "153,17,21",
+      "category": "red",
+      "tagPrefix": "CRED106",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 358.2,
+        "saturation": 0.889,
+        "value": 0.6
+      }
+    },
+    {
+      "id": 107,
+      "name": "Moot Green",
+      "hex": "#52B246",
+      "rgb": "82,178,70",
+      "category": "green",
+      "tagPrefix": "CGRN107",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 113.3,
+        "saturation": 0.607,
+        "value": 0.698
+      }
+    },
+    {
+      "id": 108,
+      "name": "Mournfang Brown",
+      "hex": "#650A09",
+      "rgb": "101,10,9",
+      "category": "brown",
+      "tagPrefix": "CBRN108",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 0.7,
+        "saturation": 0.911,
+        "value": 0.396
+      }
+    },
+    {
+      "id": 109,
+      "name": "Naggaroth Night",
+      "hex": "#3E3355",
+      "rgb": "62,51,85",
+      "category": "violet",
+      "tagPrefix": "CVIO109",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 259.4,
+        "saturation": 0.4,
+        "value": 0.333
+      }
+    },
+    {
+      "id": 110,
+      "name": "Necron Compound",
+      "hex": "#B1B5B8",
+      "rgb": "177,181,184",
+      "category": "grey",
+      "tagPrefix": "CGRY110",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 205.7,
+        "saturation": 0.038,
+        "value": 0.722
+      }
+    },
+    {
+      "id": 111,
+      "name": "Niblet Green",
+      "hex": "#648B32",
+      "rgb": "100,139,50",
+      "category": "green",
+      "tagPrefix": "CGRN111",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 86.3,
+        "saturation": 0.64,
+        "value": 0.545
+      }
+    },
+    {
+      "id": 112,
+      "name": "Nighthaunt Gloom",
+      "hex": "#798D96",
+      "rgb": "121,141,150",
+      "category": "blue",
+      "tagPrefix": "CBLU112",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 198.6,
+        "saturation": 0.193,
+        "value": 0.588
+      }
+    },
+    {
+      "id": 113,
+      "name": "Nihilakh Oxide",
+      "hex": "#85B59D",
+      "rgb": "133,181,157",
+      "category": "green",
+      "tagPrefix": "CGRN113",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 150,
+        "saturation": 0.265,
+        "value": 0.71
+      }
+    },
+    {
+      "id": 114,
+      "name": "Nuln Oil",
+      "hex": "#151203",
+      "rgb": "21,18,3",
+      "category": "black",
+      "tagPrefix": "CBLK114",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 50,
+        "saturation": 0.857,
+        "value": 0.082
+      }
+    },
+    {
+      "id": 115,
+      "name": "Nurgle's Rot",
+      "hex": "#9D8C30",
+      "rgb": "157,140,48",
+      "category": "green",
+      "tagPrefix": "CGRN115",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 50.6,
+        "saturation": 0.694,
+        "value": 0.616
+      }
+    },
+    {
+      "id": 116,
+      "name": "Nurgling Green",
+      "hex": "#849B63",
+      "rgb": "132,155,99",
+      "category": "green",
+      "tagPrefix": "CGRN116",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 84.6,
+        "saturation": 0.361,
+        "value": 0.608
+      }
+    },
+    {
+      "id": 117,
+      "name": "Ogryn Camo",
+      "hex": "#9EA94B",
+      "rgb": "158,169,75",
+      "category": "yellow",
+      "tagPrefix": "CYLW117",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 67,
+        "saturation": 0.556,
+        "value": 0.663
+      }
+    },
+    {
+      "id": 118,
+      "name": "Pallid Wych Flesh",
+      "hex": "#CDCEBE",
+      "rgb": "205,206,190",
+      "category": "grey",
+      "tagPrefix": "CGRY118",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 63.8,
+        "saturation": 0.078,
+        "value": 0.808
+      }
+    },
+    {
+      "id": 119,
+      "name": "Pink Horror",
+      "hex": "#91305D",
+      "rgb": "145,48,93",
+      "category": "pink",
+      "tagPrefix": "CPNK119",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 332.2,
+        "saturation": 0.669,
+        "value": 0.569
+      }
+    },
+    {
+      "id": 120,
+      "name": "Praxeti White",
+      "hex": "#FFFFFF",
+      "rgb": "255,255,255",
+      "category": "white",
+      "tagPrefix": "CWHT120",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0,
+        "value": 1
+      }
+    },
+    {
+      "id": 121,
+      "name": "Rakarth Flesh",
+      "hex": "#A29E92",
+      "rgb": "162,158,146",
+      "category": "grey",
+      "tagPrefix": "CGRY121",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 45,
+        "saturation": 0.099,
+        "value": 0.635
+      }
+    },
+    {
+      "id": 122,
+      "name": "Ratskin Flesh",
+      "hex": "#AE6B4E",
+      "rgb": "174,107,78",
+      "category": "brown",
+      "tagPrefix": "CBRN122",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 18.1,
+        "saturation": 0.552,
+        "value": 0.682
+      }
+    },
+    {
+      "id": 123,
+      "name": "Reikland Fleshshade",
+      "hex": "#A34529",
+      "rgb": "163,69,41",
+      "category": "brown",
+      "tagPrefix": "CBRN123",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 13.8,
+        "saturation": 0.748,
+        "value": 0.639
+      }
+    },
+    {
+      "id": 124,
+      "name": "Relictor Gold",
+      "hex": "#E8C88D",
+      "rgb": "232,200,141",
+      "category": "orange",
+      "tagPrefix": "CORG124",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 38.9,
+        "saturation": 0.392,
+        "value": 0.91
+      }
+    },
+    {
+      "id": 125,
+      "name": "Retributor Armour",
+      "hex": "#CEAE65",
+      "rgb": "206,174,101",
+      "category": "orange",
+      "tagPrefix": "CORG125",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 41.7,
+        "saturation": 0.51,
+        "value": 0.808
+      }
+    },
+    {
+      "id": 126,
+      "name": "Rhinox Hide",
+      "hex": "#493335",
+      "rgb": "73,51,53",
+      "category": "brown",
+      "tagPrefix": "CBRN126",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 354.5,
+        "saturation": 0.301,
+        "value": 0.286
+      }
+    },
+    {
+      "id": 127,
+      "name": "Runefang Steel",
+      "hex": "#C6CBD0",
+      "rgb": "198,203,208",
+      "category": "grey",
+      "tagPrefix": "CGRY127",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 210,
+        "saturation": 0.048,
+        "value": 0.816
+      }
+    },
+    {
+      "id": 128,
+      "name": "Runelord Brass",
+      "hex": "#BCAFA0",
+      "rgb": "188,175,160",
+      "category": "grey",
+      "tagPrefix": "CGRY128",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 32.1,
+        "saturation": 0.149,
+        "value": 0.737
+      }
+    },
+    {
+      "id": 129,
+      "name": "Russ Grey",
+      "hex": "#547588",
+      "rgb": "84,117,136",
+      "category": "blue",
+      "tagPrefix": "CBLU129",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 201.9,
+        "saturation": 0.382,
+        "value": 0.533
+      }
+    },
+    {
+      "id": 130,
+      "name": "Ryza Rust",
+      "hex": "#CE6426",
+      "rgb": "206,100,38",
+      "category": "orange",
+      "tagPrefix": "CORG130",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 22.1,
+        "saturation": 0.816,
+        "value": 0.808
+      }
+    },
+    {
+      "id": 131,
+      "name": "Screamer Pink",
+      "hex": "#7C1645",
+      "rgb": "124,22,69",
+      "category": "violet",
+      "tagPrefix": "CVIO131",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 332.4,
+        "saturation": 0.823,
+        "value": 0.486
+      }
+    },
+    {
+      "id": 132,
+      "name": "Screaming Bell",
+      "hex": "#B3562B",
+      "rgb": "179,86,43",
+      "category": "orange",
+      "tagPrefix": "CORG132",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 19,
+        "saturation": 0.76,
+        "value": 0.702
+      }
+    },
+    {
+      "id": 133,
+      "name": "Screaming Skull",
+      "hex": "#D4D3A3",
+      "rgb": "212,211,163",
+      "category": "brown",
+      "tagPrefix": "CBRN133",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 58.8,
+        "saturation": 0.231,
+        "value": 0.831
+      }
+    },
+    {
+      "id": 134,
+      "name": "Seraphim Sepia",
+      "hex": "#BF793E",
+      "rgb": "191,121,62",
+      "category": "orange",
+      "tagPrefix": "CORG134",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 27.4,
+        "saturation": 0.675,
+        "value": 0.749
+      }
+    },
+    {
+      "id": 135,
+      "name": "Sigmarite",
+      "hex": "#DAC38D",
+      "rgb": "218,195,141",
+      "category": "brown",
+      "tagPrefix": "CBRN135",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 42.1,
+        "saturation": 0.353,
+        "value": 0.855
+      }
+    },
+    {
+      "id": 136,
+      "name": "Skarsnik Green",
+      "hex": "#5F936F",
+      "rgb": "95,147,111",
+      "category": "green",
+      "tagPrefix": "CGRN136",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 138.5,
+        "saturation": 0.354,
+        "value": 0.576
+      }
+    },
+    {
+      "id": 137,
+      "name": "Skavenblight Dinge",
+      "hex": "#48413B",
+      "rgb": "72,65,59",
+      "category": "brown",
+      "tagPrefix": "CBRN137",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 27.7,
+        "saturation": 0.181,
+        "value": 0.282
+      }
+    },
+    {
+      "id": 138,
+      "name": "Skink Blue",
+      "hex": "#59C1CE",
+      "rgb": "89,193,206",
+      "category": "blue",
+      "tagPrefix": "CBLU138",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 186.7,
+        "saturation": 0.568,
+        "value": 0.808
+      }
+    },
+    {
+      "id": 139,
+      "name": "Skrag Brown",
+      "hex": "#904A0F",
+      "rgb": "144,74,15",
+      "category": "brown",
+      "tagPrefix": "CBRN139",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 27.4,
+        "saturation": 0.896,
+        "value": 0.565
+      }
+    },
+    {
+      "id": 140,
+      "name": "Skullcrusher Brass",
+      "hex": "#E9C58B",
+      "rgb": "233,197,139",
+      "category": "orange",
+      "tagPrefix": "CORG140",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 37,
+        "saturation": 0.403,
+        "value": 0.914
+      }
+    },
+    {
+      "id": 141,
+      "name": "Slaanesh Grey",
+      "hex": "#8E8C97",
+      "rgb": "142,140,151",
+      "category": "grey",
+      "tagPrefix": "CGRY141",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 250.9,
+        "saturation": 0.073,
+        "value": 0.592
+      }
+    },
+    {
+      "id": 142,
+      "name": "Sotek Green",
+      "hex": "#0C6A74",
+      "rgb": "12,106,116",
+      "category": "blue",
+      "tagPrefix": "CBLU142",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 185.8,
+        "saturation": 0.897,
+        "value": 0.455
+      }
+    },
+    {
+      "id": 143,
+      "name": "Soulstone Blue",
+      "hex": "#294C86",
+      "rgb": "41,76,134",
+      "category": "blue",
+      "tagPrefix": "CBLU143",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 217.4,
+        "saturation": 0.694,
+        "value": 0.525
+      }
+    },
+    {
+      "id": 144,
+      "name": "Spiritstone Red",
+      "hex": "#FD5D3D",
+      "rgb": "253,93,61",
+      "category": "red",
+      "tagPrefix": "CRED144",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 10,
+        "saturation": 0.759,
+        "value": 0.992
+      }
+    },
+    {
+      "id": 145,
+      "name": "Squig Orange",
+      "hex": "#A94F44",
+      "rgb": "169,79,68",
+      "category": "orange",
+      "tagPrefix": "CORG145",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 6.5,
+        "saturation": 0.598,
+        "value": 0.663
+      }
+    },
+    {
+      "id": 146,
+      "name": "Steel Legion Drab",
+      "hex": "#5F5134",
+      "rgb": "95,81,52",
+      "category": "brown",
+      "tagPrefix": "CBRN146",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 40.5,
+        "saturation": 0.453,
+        "value": 0.373
+      }
+    },
+    {
+      "id": 147,
+      "name": "Stirland Battlemire",
+      "hex": "#321905",
+      "rgb": "50,25,5",
+      "category": "brown",
+      "tagPrefix": "CBRN147",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 26.7,
+        "saturation": 0.9,
+        "value": 0.196
+      }
+    },
+    {
+      "id": 148,
+      "name": "Stirland Mud",
+      "hex": "#473300",
+      "rgb": "71,51,0",
+      "category": "brown",
+      "tagPrefix": "CBRN148",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 43.1,
+        "saturation": 1,
+        "value": 0.278
+      }
+    },
+    {
+      "id": 149,
+      "name": "Stegadon Scale Green",
+      "hex": "#074864",
+      "rgb": "7,72,100",
+      "category": "blue",
+      "tagPrefix": "CBLU149",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 198.1,
+        "saturation": 0.93,
+        "value": 0.392
+      }
+    },
+    {
+      "id": 150,
+      "name": "Stormfang",
+      "hex": "#7188AA",
+      "rgb": "113,136,170",
+      "category": "blue",
+      "tagPrefix": "CBLU150",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 215.8,
+        "saturation": 0.335,
+        "value": 0.667
+      }
+    },
+    {
+      "id": 151,
+      "name": "Stormhost Silver",
+      "hex": "#D1D2D4",
+      "rgb": "209,210,212",
+      "category": "grey",
+      "tagPrefix": "CGRY151",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 220,
+        "saturation": 0.014,
+        "value": 0.831
+      }
+    },
+    {
+      "id": 152,
+      "name": "Stormvermin Fur",
+      "hex": "#736C66",
+      "rgb": "115,108,102",
+      "category": "grey",
+      "tagPrefix": "CGRY152",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 27.7,
+        "saturation": 0.113,
+        "value": 0.451
+      }
+    },
+    {
+      "id": 153,
+      "name": "Straken Green",
+      "hex": "#628026",
+      "rgb": "98,128,38",
+      "category": "green",
+      "tagPrefix": "CGRN153",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 80,
+        "saturation": 0.703,
+        "value": 0.502
+      }
+    },
+    {
+      "id": 154,
+      "name": "Sybarite Green",
+      "hex": "#30A66C",
+      "rgb": "48,166,108",
+      "category": "green",
+      "tagPrefix": "CGRN154",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 150.5,
+        "saturation": 0.711,
+        "value": 0.651
+      }
+    },
+    {
+      "id": 155,
+      "name": "Sycorax Bronze",
+      "hex": "#CBB394",
+      "rgb": "203,179,148",
+      "category": "brown",
+      "tagPrefix": "CBRN155",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 33.8,
+        "saturation": 0.271,
+        "value": 0.796
+      }
+    },
+    {
+      "id": 156,
+      "name": "Sylvaneth Bark",
+      "hex": "#5A5140",
+      "rgb": "90,81,64",
+      "category": "brown",
+      "tagPrefix": "CBRN156",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 39.2,
+        "saturation": 0.289,
+        "value": 0.353
+      }
+    },
+    {
+      "id": 157,
+      "name": "Tallarn Sand",
+      "hex": "#A67610",
+      "rgb": "166,118,16",
+      "category": "brown",
+      "tagPrefix": "CBRN157",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 40.8,
+        "saturation": 0.904,
+        "value": 0.651
+      }
+    },
+    {
+      "id": 158,
+      "name": "Tau Light Ochre",
+      "hex": "#BF6E1D",
+      "rgb": "191,110,29",
+      "category": "orange",
+      "tagPrefix": "CORG158",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 30,
+        "saturation": 0.848,
+        "value": 0.749
+      }
+    },
+    {
+      "id": 159,
+      "name": "Teclis Blue",
+      "hex": "#317FC1",
+      "rgb": "49,127,193",
+      "category": "blue",
+      "tagPrefix": "CBLU159",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 207.5,
+        "saturation": 0.746,
+        "value": 0.757
+      }
+    },
+    {
+      "id": 160,
+      "name": "Temple Guard Blue",
+      "hex": "#329B8D",
+      "rgb": "50,155,141",
+      "category": "green",
+      "tagPrefix": "CGRN160",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 172,
+        "saturation": 0.677,
+        "value": 0.608
+      }
+    },
+    {
+      "id": 161,
+      "name": "Terminatus Stone",
+      "hex": "#BDAA9B",
+      "rgb": "189,170,155",
+      "category": "grey",
+      "tagPrefix": "CGRY161",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 26.5,
+        "saturation": 0.18,
+        "value": 0.741
+      }
+    },
+    {
+      "id": 162,
+      "name": "Thousand Sons Blue",
+      "hex": "#18ABCC",
+      "rgb": "24,171,204",
+      "category": "blue",
+      "tagPrefix": "CBLU162",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 191,
+        "saturation": 0.882,
+        "value": 0.8
+      }
+    },
+    {
+      "id": 163,
+      "name": "Thunderhawk Blue",
+      "hex": "#417175",
+      "rgb": "65,113,117",
+      "category": "blue",
+      "tagPrefix": "CBLU163",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 184.6,
+        "saturation": 0.444,
+        "value": 0.459
+      }
+    },
+    {
+      "id": 164,
+      "name": "Troll Slayer Orange",
+      "hex": "#F46C2E",
+      "rgb": "244,108,46",
+      "category": "orange",
+      "tagPrefix": "CORG164",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 18.8,
+        "saturation": 0.811,
+        "value": 0.957
+      }
+    },
+    {
+      "id": 165,
+      "name": "Tuskgor Fur",
+      "hex": "#883736",
+      "rgb": "136,55,54",
+      "category": "brown",
+      "tagPrefix": "CBRN165",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 0.7,
+        "saturation": 0.603,
+        "value": 0.533
+      }
+    },
+    {
+      "id": 166,
+      "name": "Typhus Corrosion",
+      "hex": "#453F31",
+      "rgb": "69,63,49",
+      "category": "brown",
+      "tagPrefix": "CBRN166",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 42,
+        "saturation": 0.29,
+        "value": 0.271
+      }
+    },
+    {
+      "id": 167,
+      "name": "Tyrant Skull",
+      "hex": "#C6AF8B",
+      "rgb": "198,175,139",
+      "category": "brown",
+      "tagPrefix": "CBRN167",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 36.6,
+        "saturation": 0.298,
+        "value": 0.776
+      }
+    },
+    {
+      "id": 168,
+      "name": "Ulthuan Grey",
+      "hex": "#C7E0DA",
+      "rgb": "199,224,218",
+      "category": "grey",
+      "tagPrefix": "CGRY168",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 165.6,
+        "saturation": 0.112,
+        "value": 0.878
+      }
+    },
+    {
+      "id": 169,
+      "name": "Underhive Ash",
+      "hex": "#BFBD80",
+      "rgb": "191,189,128",
+      "category": "brown",
+      "tagPrefix": "CBRN169",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 58.1,
+        "saturation": 0.33,
+        "value": 0.749
+      }
+    },
+    {
+      "id": 170,
+      "name": "Ungor Flesh",
+      "hex": "#D7A767",
+      "rgb": "215,167,103",
+      "category": "orange",
+      "tagPrefix": "CORG170",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 34.3,
+        "saturation": 0.521,
+        "value": 0.843
+      }
+    },
+    {
+      "id": 171,
+      "name": "Ushabti Bone",
+      "hex": "#BCBC80",
+      "rgb": "188,188,128",
+      "category": "brown",
+      "tagPrefix": "CBRN171",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 60,
+        "saturation": 0.319,
+        "value": 0.737
+      }
+    },
+    {
+      "id": 172,
+      "name": "Valhallan Blizzard",
+      "hex": "#FDF9EE",
+      "rgb": "253,249,238",
+      "category": "white",
+      "tagPrefix": "CWHT172",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 44,
+        "saturation": 0.059,
+        "value": 0.992
+      }
+    },
+    {
+      "id": 173,
+      "name": "Verminlord Hide",
+      "hex": "#773A37",
+      "rgb": "119,58,55",
+      "category": "brown",
+      "tagPrefix": "CBRN173",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 2.8,
+        "saturation": 0.538,
+        "value": 0.467
+      }
+    },
+    {
+      "id": 174,
+      "name": "Waaagh! Flesh",
+      "hex": "#20552B",
+      "rgb": "32,85,43",
+      "category": "green",
+      "tagPrefix": "CGRN174",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 132.5,
+        "saturation": 0.624,
+        "value": 0.333
+      }
+    },
+    {
+      "id": 175,
+      "name": "Warboss Green",
+      "hex": "#3E7F5D",
+      "rgb": "62,127,93",
+      "category": "green",
+      "tagPrefix": "CGRN175",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 148.6,
+        "saturation": 0.512,
+        "value": 0.498
+      }
+    },
+    {
+      "id": 176,
+      "name": "Warpfiend Grey",
+      "hex": "#6C6A75",
+      "rgb": "108,106,117",
+      "category": "grey",
+      "tagPrefix": "CGRY176",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 250.9,
+        "saturation": 0.094,
+        "value": 0.459
+      }
+    },
+    {
+      "id": 177,
+      "name": "Warplock Bronze",
+      "hex": "#695154",
+      "rgb": "105,81,84",
+      "category": "brown",
+      "tagPrefix": "CBRN177",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "reviewed-override",
+        "hue": 352.5,
+        "saturation": 0.229,
+        "value": 0.412
+      }
+    },
+    {
+      "id": 178,
+      "name": "Warpstone Glow",
+      "hex": "#1E7332",
+      "rgb": "30,115,50",
+      "category": "green",
+      "tagPrefix": "CGRN178",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 134.1,
+        "saturation": 0.739,
+        "value": 0.451
+      }
+    },
+    {
+      "id": 179,
+      "name": "Waystone Green",
+      "hex": "#018675",
+      "rgb": "1,134,117",
+      "category": "green",
+      "tagPrefix": "CGRN179",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 172.3,
+        "saturation": 0.993,
+        "value": 0.525
+      }
+    },
+    {
+      "id": 180,
+      "name": "Waywatcher Green",
+      "hex": "#78B04B",
+      "rgb": "120,176,75",
+      "category": "green",
+      "tagPrefix": "CGRN180",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 93.3,
+        "saturation": 0.574,
+        "value": 0.69
+      }
+    },
+    {
+      "id": 181,
+      "name": "Wazdakka Red",
+      "hex": "#8C0A0C",
+      "rgb": "140,10,12",
+      "category": "red",
+      "tagPrefix": "CRED181",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 359.1,
+        "saturation": 0.929,
+        "value": 0.549
+      }
+    },
+    {
+      "id": 182,
+      "name": "White Scar",
+      "hex": "#FFFFFF",
+      "rgb": "255,255,255",
+      "category": "white",
+      "tagPrefix": "CWHT182",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 0,
+        "saturation": 0,
+        "value": 1
+      }
+    },
+    {
+      "id": 183,
+      "name": "Wild Rider Red",
+      "hex": "#EB2E28",
+      "rgb": "235,46,40",
+      "category": "red",
+      "tagPrefix": "CRED183",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 1.8,
+        "saturation": 0.83,
+        "value": 0.922
+      }
+    },
+    {
+      "id": 184,
+      "name": "Wrack White",
+      "hex": "#DEDAD9",
+      "rgb": "222,218,217",
+      "category": "grey",
+      "tagPrefix": "CGRY184",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 12,
+        "saturation": 0.023,
+        "value": 0.871
+      }
+    },
+    {
+      "id": 185,
+      "name": "Xereus Purple",
+      "hex": "#471F5E",
+      "rgb": "71,31,94",
+      "category": "violet",
+      "tagPrefix": "CVIO185",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 278.1,
+        "saturation": 0.67,
+        "value": 0.369
+      }
+    },
+    {
+      "id": 186,
+      "name": "XV‑88",
+      "hex": "#72481E",
+      "rgb": "114,72,30",
+      "category": "brown",
+      "tagPrefix": "CBRN186",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 30,
+        "saturation": 0.737,
+        "value": 0.447
+      }
+    },
+    {
+      "id": 187,
+      "name": "Yriel Yellow",
+      "hex": "#FFDB01",
+      "rgb": "255,219,1",
+      "category": "yellow",
+      "tagPrefix": "CYLW187",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 51.5,
+        "saturation": 0.996,
+        "value": 1
+      }
+    },
+    {
+      "id": 188,
+      "name": "Zamesi Desert",
+      "hex": "#DCA026",
+      "rgb": "220,160,38",
+      "category": "orange",
+      "tagPrefix": "CORG188",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 40.2,
+        "saturation": 0.827,
+        "value": 0.863
+      }
+    },
+    {
+      "id": 189,
+      "name": "Zandri Dust",
+      "hex": "#9E915C",
+      "rgb": "158,145,92",
+      "category": "brown",
+      "tagPrefix": "CBRN189",
+      "mappingStatus": "proposed",
+      "classification": {
+        "method": "hsv-v1",
+        "hue": 48.2,
+        "saturation": 0.418,
+        "value": 0.62
+      }
+    }
+  ],
+  "schemaVersion": 1,
+  "source": "data/reference/citadel-colours-original.json",
+  "status": "proposed-not-reconciled-with-existing-tags",
+  "tagFormat": "C + groupCode (3 letters) + catalogue colourId (3 digits) + specimen (1 digit, 0–9)",
+  "notes": [
+    "Grouping is based on display RGB values, not paint range or measured camera colour.",
+    "Metallic finishes cannot be inferred from HEX.",
+    "Existing ten programmed tags must be reconciled before use.",
+    "Do not regenerate or change prefixes after programming tags without an explicit migration."
+  ],
+  "groups": [
+    {
+      "id": "black",
+      "name": "Schwarz",
+      "code": "BLK"
+    },
+    {
+      "id": "grey",
+      "name": "Grau",
+      "code": "GRY"
+    },
+    {
+      "id": "white",
+      "name": "Weiß",
+      "code": "WHT"
+    },
+    {
+      "id": "red",
+      "name": "Rot",
+      "code": "RED"
+    },
+    {
+      "id": "orange",
+      "name": "Orange",
+      "code": "ORG"
+    },
+    {
+      "id": "yellow",
+      "name": "Gelb",
+      "code": "YLW"
+    },
+    {
+      "id": "green",
+      "name": "Grün",
+      "code": "GRN"
+    },
+    {
+      "id": "blue",
+      "name": "Blau",
+      "code": "BLU"
+    },
+    {
+      "id": "violet",
+      "name": "Violett",
+      "code": "VIO"
+    },
+    {
+      "id": "pink",
+      "name": "Rosa",
+      "code": "PNK"
+    },
+    {
+      "id": "brown",
+      "name": "Braun",
+      "code": "BRN"
+    }
+  ]
+}

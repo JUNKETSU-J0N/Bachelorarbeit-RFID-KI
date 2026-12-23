@@ -1,0 +1,34 @@
+    <div class="sidebar">
+      <p class="nav-label">{{ 'navigation.workspace' | translate }}</p>
+      <mat-nav-list [attr.aria-label]="'navigation.mainLabel' | translate">
+        <a mat-list-item routerLink="/ki" routerLinkActive="active" #ki="routerLinkActive" [activated]="ki.isActive" ariaCurrentWhenActive="page">
+          <svg matListItemIcon viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4v13H4z"/><circle cx="12" cy="13" r="4"/></svg>
+          <span matListItemTitle>{{ 'navigation.ki' | translate }}</span>
+        </a>
+        <a mat-list-item routerLink="/rfid" routerLinkActive="active" #rfid="routerLinkActive" [activated]="rfid.isActive" ariaCurrentWhenActive="page">
+          <svg matListItemIcon viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="9" height="10" rx="2"/><path d="M15 8a6 6 0 0 1 0 8M18 4a12 12 0 0 1 0 16"/></svg>
+          <span matListItemTitle>{{ 'navigation.rfid' | translate }}</span>
+        </a>
+        <a mat-list-item routerLink="/regalkonfiguration" routerLinkActive="active" #config="routerLinkActive" [activated]="config.isActive" ariaCurrentWhenActive="page">
+          <svg matListItemIcon viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
+          <span matListItemTitle>{{ 'navigation.configuration' | translate }}</span>
+        </a>
+        <a mat-list-item routerLink="/test" routerLinkActive="active" #test="routerLinkActive" [activated]="test.isActive" ariaCurrentWhenActive="page">
+          <svg matListItemIcon viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4 19a1.3 1.3 0 0 0 1 2h14a1.3 1.3 0 0 0 1-2L14 9V3M7 15h10"/><circle cx="10" cy="18" r=".5"/></svg>
+          <span matListItemTitle>{{ 'navigation.test' | translate }}</span>
+        </a>
+      </mat-nav-list>
+      <div class="theme-control">
+        <button class="theme-button" (click)="theme.toggle()" [attr.aria-pressed]="theme.darkMode()" [attr.aria-label]="'theme.darkLabel' | translate">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            @if (theme.darkMode()) {
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/>
+            } @else {
+              <path d="M20 15.5A9 9 0 0 1 8.5 4 9 9 0 1 0 20 15.5z"/>
+            }
+          </svg>
+          {{ (theme.darkMode() ? 'theme.switchToLight' : 'theme.switchToDark') | translate }}
+        </button>
+      </div>
+    </div>
+

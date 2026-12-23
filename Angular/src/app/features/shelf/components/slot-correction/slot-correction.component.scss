@@ -1,0 +1,9 @@
+mat-form-field { width: 100%; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+h3 { margin-top: 24px; }
+.notice { color: var(--mat-sys-primary); font-weight: 600; }
+.release { margin-top: 24px; }
+.history-entry { border-top: 1px solid var(--mat-sys-outline-variant); padding: 8px 0; }
+.history-entry p { margin: 4px 0; font-size: 13px; }
+[role='alert'] { color: var(--mat-sys-error); }
+.action-icon { width: 18px; height: 18px; display: inline-block; vertical-align: middle; margin-right: 8px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }

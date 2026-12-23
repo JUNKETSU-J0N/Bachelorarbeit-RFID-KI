@@ -1,0 +1,7 @@
+{
+  "train": 0.70,
+  "val": 0.15,
+  "test": 0.15,
+  "unit": "capture_session",
+  "note": "Zielquoten für spätere Aufteilung; kein automatischer Split implementiert. Zusammengehörige Serien nicht trennen."
+}

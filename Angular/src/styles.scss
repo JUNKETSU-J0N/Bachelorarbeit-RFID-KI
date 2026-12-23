@@ -1,0 +1,36 @@
+@use '@angular/material' as mat;
+@use './theme-colors' as colors;
+
+html {
+  color-scheme: dark;
+  @include mat.theme((
+    color: (primary: colors.$primary-palette, tertiary: colors.$tertiary-palette),
+    typography: Arial,
+    density: 0,
+  ));
+  @include mat.theme-overrides((
+    primary: light-dark(#4b6500, #C8FF00),
+    on-primary: light-dark(#ffffff, #06110D),
+    primary-container: light-dark(#d9f59a, #283b08),
+    on-primary-container: light-dark(#182500, #C8FF00),
+    surface: light-dark(#f7faf3, #06110D),
+    surface-container-lowest: light-dark(#ffffff, #030906),
+    surface-container-low: light-dark(#f0f5e9, #0b1b13),
+    surface-container: light-dark(#eaf0e1, #102219),
+    surface-container-high: light-dark(#e3ead9, #182d21),
+    surface-container-highest: light-dark(#dce4d1, #203829),
+    on-surface: light-dark(#192218, #e6efdf),
+    on-surface-variant: light-dark(#485443, #b8c9b0),
+    outline: light-dark(#717e67, #829379),
+    outline-variant: light-dark(#c1cdb6, #304630),
+  ));
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+}
+
+*, *::before, *::after { box-sizing: border-box; }

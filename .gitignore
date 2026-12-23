@@ -1,0 +1,19 @@
+# Generated files and local configuration
+node_modules/
+.angular/
+dist/
+target/
+.venv/
+__pycache__/
+*.py[cod]
+.runtime/
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+!.env.example
+logs/
+*.log
+Python/yolo_training/runs/
+Python/yolo_training/datasets/

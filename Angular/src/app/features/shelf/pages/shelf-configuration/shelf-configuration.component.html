@@ -1,0 +1,19 @@
+<h1>{{ 'navigation.configuration' | translate }}</h1>
+<p>{{ 'configuration.description' | translate }}</p>
+<form (ngSubmit)="save()">
+  <div class="fields">
+    <mat-form-field appearance="outline">
+      <mat-label>{{ 'configuration.rows' | translate }}</mat-label>
+      <input matInput type="number" name="rows" [(ngModel)]="rows" min="1" max="20" step="1" required>
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>{{ 'configuration.columns' | translate }}</mat-label>
+      <input matInput type="number" name="columns" [(ngModel)]="columns" min="1" max="20" step="1" required>
+    </mat-form-field>
+  </div>
+  <p>{{ 'configuration.resetHint' | translate }}</p>
+  <button mat-flat-button type="submit" [disabled]="shelf.busy() || !shelf.loaded()">{{ 'configuration.save' | translate }}</button>
+  @if (message()) { <p role="status">{{ message() | translate }}</p> }
+  @if (shelf.error()) { <p role="alert">{{ shelf.error() | translate }}</p> }
+</form>
+<p>{{ 'configuration.current' | translate:{rows: shelf.configuration().rows, columns: shelf.configuration().columns, slots: shelf.slots().length} }}</p>

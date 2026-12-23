@@ -1,0 +1,14 @@
+@use '@angular/material' as mat;
+
+.toolbar {
+  gap: 12px;
+  height: 64px;
+  @include mat.toolbar-overrides((
+    container-background-color: var(--mat-sys-primary),
+    container-text-color: var(--mat-sys-on-primary),
+  ));
+}
+.brand { font-weight: 700; }
+.toolbar-caption { margin-left: auto; font-size: 13px; }
+button { color: var(--mat-sys-on-primary); }
+@media (max-width: 600px) { .toolbar-caption { display: none; } }

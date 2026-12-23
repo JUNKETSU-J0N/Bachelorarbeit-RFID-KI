@@ -1,0 +1,21 @@
+{
+  "dataset": "datasets/citadel-development-02",
+  "model": "models/pretrained/yolov8n.pt",
+  "epochs": 120,
+  "imgsz": 960,
+  "batch": 2,
+  "device": "0",
+  "workers": 0,
+  "seed": 42,
+  "patience": 30,
+  "amp": false,
+  "hsv_h": 0.0,
+  "hsv_s": 0.0,
+  "hsv_v": 0.0,
+  "mosaic": 0.0,
+  "mixup": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "scale": 0.1,
+  "translate": 0.05
+}
